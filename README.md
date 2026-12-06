@@ -1,5 +1,10 @@
 # Serilog.Sinks.TextWriter
 
+> [!IMPORTANT]
+> _Serilog.Sinks.TextWriter development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.TextWriter/README.md)
+
 The System.IO.TextWriter sink for Serilog.
 
 [![Build status](https://ci.appveyor.com/api/projects/status/rkbgynaaav6g6789?svg=true)](https://ci.appveyor.com/project/serilog/serilog-sinks-textwriter) [![NuGet Version](http://img.shields.io/nuget/v/Serilog.Sinks.TextWriter.svg?style=flat)](https://www.nuget.org/packages/Serilog.Sinks.TextWriter/)
